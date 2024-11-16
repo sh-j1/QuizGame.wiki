@@ -17,5 +17,7 @@ javac -d bin src/*.java
 java -cp bin QuizServer
 ```
 4. Run the client:
-`java -cp bin QuizClient`
-`java -cp bin QuizClientGUI`
+```bash
+java -cp bin QuizClient
+java -cp bin QuizClientGUI
+```
